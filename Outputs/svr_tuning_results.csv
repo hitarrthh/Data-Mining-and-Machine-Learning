@@ -1,0 +1,2 @@
+Best_Parameters,Best_CV_RMSE,Tuning_Sample_Size,CV_Folds
+"{'gamma': 'auto', 'epsilon': 0.01, 'C': 200}",4.316683528238943,10000,5

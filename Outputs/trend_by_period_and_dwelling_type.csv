@@ -1,0 +1,73 @@
+Construction_Period,DwellingTypeDescr,Property_Count,BER_Median,CO2_Median
+Pre-1950,Basement Dwelling,43,218.15,30.51
+Pre-1950,Detached house,8335,217.44,52.06
+Pre-1950,End of terrace house,2018,222.44,44.730000000000004
+Pre-1950,Ground-floor apartment,743,208.68,30.36
+Pre-1950,Maisonette,87,257.63,44.17
+Pre-1950,Mid-floor apartment,840,205.595,28.72
+Pre-1950,Mid-terrace house,5979,227.24,44.48
+Pre-1950,Semi-detached house,3835,208.76,44.06
+Pre-1950,Top-floor apartment,964,222.315,30.310000000000002
+1950-1969,Basement Dwelling,1,292.1,53.43
+1950-1969,Detached house,5328,208.425,49.685
+1950-1969,End of terrace house,1899,215.0,42.36
+1950-1969,Ground-floor apartment,161,217.44,37.3
+1950-1969,Maisonette,18,238.39999999999998,39.055
+1950-1969,Mid-floor apartment,118,191.01999999999998,31.66
+1950-1969,Mid-terrace house,3911,206.08,39.87
+1950-1969,Semi-detached house,7264,195.58499999999998,40.52
+1950-1969,Top-floor apartment,167,230.1,37.44
+1970-1979,Basement Dwelling,1,328.41,42.04
+1970-1979,Detached house,10334,201.10000000000002,48.525000000000006
+1970-1979,End of terrace house,1856,193.775,39.435
+1970-1979,Ground-floor apartment,179,221.83,38.95
+1970-1979,Maisonette,25,242.67,41.91
+1970-1979,Mid-floor apartment,174,176.905,29.950000000000003
+1970-1979,Mid-terrace house,3338,180.575,36.05
+1970-1979,Semi-detached house,9145,191.76,40.33
+1970-1979,Top-floor apartment,145,219.29,35.34
+1980-1989,Basement Dwelling,1,179.42,22.97
+1980-1989,Detached house,9524,170.16,42.355000000000004
+1980-1989,End of terrace house,1305,174.72,34.49
+1980-1989,Ground-floor apartment,303,226.14,36.41
+1980-1989,Maisonette,45,201.0,32.72
+1980-1989,Mid-floor apartment,225,182.12,28.04
+1980-1989,Mid-terrace house,1998,161.33499999999998,30.564999999999998
+1980-1989,Semi-detached house,5312,169.025,35.635000000000005
+1980-1989,Top-floor apartment,293,216.49,32.98
+1990-1999,Basement Dwelling,3,170.58,30.6
+1990-1999,Detached house,13530,144.34,36.04
+1990-1999,End of terrace house,1006,177.865,32.474999999999994
+1990-1999,Ground-floor apartment,1020,209.20499999999998,29.735
+1990-1999,Maisonette,236,172.405,26.240000000000002
+1990-1999,Mid-floor apartment,1334,175.77,23.505000000000003
+1990-1999,Mid-terrace house,1499,166.53,29.27
+1990-1999,Semi-detached house,8944,155.84,32.315
+1990-1999,Top-floor apartment,1204,200.905,27.490000000000002
+2000-2009,Apartment,2,154.26,19.744999999999997
+2000-2009,Basement Dwelling,6,215.91000000000003,39.125
+2000-2009,Detached house,24741,121.07,30.48
+2000-2009,End of terrace house,2973,148.65,28.64
+2000-2009,Ground-floor apartment,3917,170.59,26.87
+2000-2009,Maisonette,1038,140.925,23.134999999999998
+2000-2009,Mid-floor apartment,5128,145.85500000000002,21.95
+2000-2009,Mid-terrace house,4638,136.005,25.15
+2000-2009,Semi-detached house,14228,143.62,30.07
+2000-2009,Top-floor apartment,4094,171.175,25.65
+2010-2019,Detached house,5214,53.06,10.555
+2010-2019,End of terrace house,347,60.42,11.85
+2010-2019,Ground-floor apartment,143,133.49,22.54
+2010-2019,Maisonette,23,122.65,21.24
+2010-2019,Mid-floor apartment,325,100.29,17.67
+2010-2019,Mid-terrace house,420,73.675,13.06
+2010-2019,Semi-detached house,1481,46.95,9.38
+2010-2019,Top-floor apartment,162,121.94,21.509999999999998
+2020 onwards,Basement Dwelling,83,41.86,5.36
+2020 onwards,Detached house,8385,36.31,4.7
+2020 onwards,End of terrace house,5976,38.16,4.89
+2020 onwards,Ground-floor apartment,4637,44.75,5.75
+2020 onwards,Maisonette,1832,36.025000000000006,4.62
+2020 onwards,Mid-floor apartment,9761,35.87,4.76
+2020 onwards,Mid-terrace house,6856,36.02,4.62
+2020 onwards,Semi-detached house,12773,37.56,4.82
+2020 onwards,Top-floor apartment,4228,42.805,5.56
